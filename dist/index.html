@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Islom mehmonxonasi. Xona turlarini ko‘ring, safar narxini hisoblang va telefon orqali bron qiling.">
+<title>Islom mehmonxonasi | Xonalar va narxlar</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="mark" viewBox="0 0 48 56"><path d="M5 51V25Q5 12 24 3Q43 12 43 25V51ZM24 48V16M24 41Q9 37 11 25Q24 29 24 41Q39 37 37 25Q24 29 24 41ZM24 30Q15 21 24 14Q33 21 24 30Z"/></symbol>
+<symbol id="tel" viewBox="0 0 24 24"><path d="M6 3H3Q1 4 4 12Q8 20 19 22Q22 22 22 19V16L16 14L14 16Q9 14 8 10L10 8L8 3Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H21M14 5L21 12L14 19"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3V8M17 3V8M3 11H21"/></symbol>
+<symbol id="bed" viewBox="0 0 24 24"><path d="M2 20V5M22 20V13H2M2 17H22M11 13V8H19Q22 8 22 13"/><circle cx="6.5" cy="10" r="2"/></symbol>
+</svg>
+<main>
+<section class="hero" id="bosh">
+<img id="scene" fetchpriority="high" src="https://images.unsplash.com/photo-1743410975074-4be327c0ae63?auto=format&amp;fit=crop&amp;w=2000&amp;h=1250&amp;q=85" alt="Mehmonxona xonasi namunasi">
+<header class="wrap">
+<a class="logo" href="#bosh"><svg><use href="#mark"/></svg><span>ISLOM<small>MEHMONXONASI</small></span></a>
+<nav id="menu"><a href="#bosh">Bosh sahifa</a><a href="#xonalar">Xonalar</a><a href="#biz">Biz haqimizda</a><a href="#aloqa">Aloqa</a></nav>
+<a class="phone" href="tel:+998704840233"><svg><use href="#tel"/></svg>+998 70 484 02 33</a>
+<button id="toggle" aria-label="Menyu" aria-controls="menu" aria-expanded="false">☰</button>
+</header>
+<div class="intro">
+<div class="label">Xush kelibsiz</div>
+<h1>Islom mehmonxonasi</h1>
+<p>Safaringizda o‘zingizni uydagidek his qiling.</p>
+<a class="outline" href="#xonalar">Xonalarni ko‘rish <svg><use href="#arrow"/></svg></a>
+</div>
+<div class="wrap controls"><small>Namunaviy surat</small><div><button id="prev" aria-label="Oldingi surat"><svg><use href="#arrow"/></svg></button><span id="count" aria-live="polite">01 / 04</span><button id="next" aria-label="Keyingi surat"><svg><use href="#arrow"/></svg></button></div></div>
+</section>
+<form id="booking" class="wrap">
+<label><svg><use href="#cal"/></svg><span>Kelish sanasi</span><input id="start" type="date" required></label>
+<label><svg><use href="#cal"/></svg><span>Ketish sanasi</span><input id="end" type="date" required></label>
+<label><svg><use href="#bed"/></svg><span>Xona turi</span><select id="room"></select></label>
+<button class="cta">Narxni hisoblash <svg><use href="#arrow"/></svg></button>
+</form>
+<section id="xonalar" class="wrap">
+<div class="label">Xonalar va narxlar</div>
+<h2>Xonangizni tanlang</h2>
+<div id="cards"></div>
+<p class="note">Suratlar va xona turlari namuna sifatida berilgan. Narxlar taxminiy. Aniq narx va bo‘sh xonalarni telefon orqali bilib oling.</p>
+</section>
+<section id="biz" class="wrap">
+<img src="img/islom.jpg" alt="Mehmonxona asoschisi Fattuloyev Islom" width="864" height="1152" loading="lazy">
+<div><div class="label">Biz haqimizda</div><h2>Mehmonxona asoschisi</h2>
+<p>Islom mehmonxonasiga Fattuloyev Islom asos solgan. U 2005-yilda Denovda tug‘ilgan.</p>
+<p>Yolg‘iz yoki hamrohingiz bilan sayohat qilyapsizmi? Bizga qo‘ng‘iroq qiling. Safar sanalaringiz va xohishingizga mos xona tanlashda yordam beramiz.</p>
+</div></section>
+</main>
+<footer id="aloqa"><div class="wrap"><div class="label">Aloqa va bron</div><h2>Biz bilan bog‘laning</h2>
+<a href="tel:+998704840233" class="cta"><svg><use href="#tel"/></svg>+998 70 484 02 33</a>
+<p>Manzil va yetib kelish yo‘lini ham shu raqamdan bilib olishingiz mumkin.</p>
+<a href="#bosh">© Islom mehmonxonasi ↑</a></div></footer>
+<dialog id="result" aria-labelledby="summary"><button id="close" aria-label="Yopish">×</button><div class="label">Taxminiy hisob</div><h2 id="summary"></h2><p id="dates"></p><p id="math"></p><strong id="total"></strong><p>Xona hali band qilinmadi. Bron va yakuniy narxni tasdiqlash uchun qo‘ng‘iroq qiling.</p><a class="cta" href="tel:+998704840233"><svg><use href="#tel"/></svg>+998 70 484 02 33</a><button id="edit">Sanalarni o‘zgartirish</button></dialog>
+</body></html>
